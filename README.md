@@ -9,7 +9,7 @@ It fetches real-time weather data using the OpenWeatherMap API.
 - Weather description
 - Responsive UI
 
-## 🛠Technologies
+## Technologies
 - HTML
 - CSS
 - JavaScript
